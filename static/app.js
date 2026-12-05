@@ -54,6 +54,7 @@ async function ieladetEdienkarti() {
       nosaukums.htmlFor = id;
       const lauks = document.createElement("input");
       Object.assign(lauks, { type: "number", id, min: 0, max: 10, step: 1, value: 0 });
+      lauks.defaultValue = 0; // pēc formas notīrīšanas lauks atkal rāda 0
       lauks.className = "ediens-daudzums";
       lauks.dataset.edienaId = e.id;
       lauks.addEventListener("input", atjaunotKopsummu);

@@ -52,6 +52,7 @@ h3 {
 }
 
 .ediens-nosaukums {
+  margin: 0; /* bez vispārīgā label atstarpes, lai nosaukums ir vienā līmenī ar cenu */
   flex: 1;
   min-width: 0;
   overflow-wrap: anywhere;
