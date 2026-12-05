@@ -1,4 +1,12 @@
-/* Kafejnīcas „Pupiņa” lapas izskats (pamata versija) */
+/* Kafejnīcas „Pupiņa” lapas izskats */
+
+/* S1: kafejnīcas krāsas */
+:root {
+  --bruna: #6f4e37;        /* galvenā krāsa – kafijas brūna */
+  --bruna-tumsa: #4e3626;  /* pogām, kad pele ir virs tām */
+  --fons: #faf6f1;         /* gaiši krēmīgs fons */
+  --linija: #e4d8cb;       /* atdalītājlīnijas */
+}
 
 * {
   box-sizing: border-box;
@@ -8,13 +16,15 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.4;
-  color: #222;
-  background: #fff;
+  color: #2b2118;
+  background: var(--fons);
 }
 
 .galva {
   padding: 1rem;
   text-align: center;
+  background: var(--bruna);
+  color: #fff;
 }
 
 .galva h1 {
@@ -35,11 +45,13 @@ body {
 h2 {
   font-size: 1.3rem;
   margin: 1rem 0 0.5rem;
+  color: var(--bruna);
 }
 
 h3 {
   font-size: 1.05rem;
   margin: 1rem 0 0.25rem;
+  color: var(--bruna);
 }
 
 /* Viens ēdiens ēdienkartē */
@@ -48,7 +60,7 @@ h3 {
   align-items: center;
   gap: 0.75rem;
   padding: 0.4rem 0;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid var(--linija);
 }
 
 .ediens-nosaukums {
@@ -75,6 +87,14 @@ input {
   font: inherit;
   padding: 0.4rem;
   max-width: 100%;
+  border: 1px solid #c9b8a6;
+  border-radius: 6px;
+  background: #fff;
+}
+
+input:focus {
+  outline: 2px solid var(--bruna);
+  outline-offset: 1px;
 }
 
 #klients {
@@ -90,6 +110,15 @@ input {
   font: inherit;
   padding: 0.5rem 1.2rem;
   cursor: pointer;
+  color: #fff;
+  background: var(--bruna);
+  border: none;
+  border-radius: 8px; /* noapaļoti stūri */
+}
+
+/* Tumšāka poga, kad pele ir virs tās */
+.poga:hover {
+  background: var(--bruna-tumsa);
 }
 
 .rinda-ievade {
@@ -121,4 +150,16 @@ input {
 
 .statusa-rindas {
   padding-left: 1.2rem;
+}
+
+/* Šaurs ekrāns (līdz 600 px): daudzuma lauks zem ēdiena nosaukuma */
+@media (max-width: 600px) {
+  .ediens {
+    flex-wrap: wrap;
+    row-gap: 0.3rem;
+  }
+
+  .ediens-nosaukums {
+    flex-basis: 100%;
+  }
 }
