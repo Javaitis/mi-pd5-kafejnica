@@ -1,0 +1,123 @@
+/* Kafejnīcas „Pupiņa” lapas izskats (pamata versija) */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.4;
+  color: #222;
+  background: #fff;
+}
+
+.galva {
+  padding: 1rem;
+  text-align: center;
+}
+
+.galva h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.saturs {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+}
+
+.sadala {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 1rem 0 0.5rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+  margin: 1rem 0 0.25rem;
+}
+
+/* Viens ēdiens ēdienkartē */
+.ediens {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.ediens-nosaukums {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ediens-cena {
+  white-space: nowrap;
+}
+
+.ediens-daudzums {
+  width: 4rem;
+}
+
+label {
+  display: block;
+  margin: 1rem 0 0.25rem;
+}
+
+input {
+  font: inherit;
+  padding: 0.4rem;
+  max-width: 100%;
+}
+
+#klients {
+  width: 100%;
+}
+
+.kopa {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.poga {
+  font: inherit;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+}
+
+.rinda-ievade {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.rinda-ievade input {
+  flex: 1;
+  min-width: 0;
+}
+
+.zinojums {
+  min-height: 1.4em;
+}
+
+.zinojums.veiksme {
+  color: #1a7f37;
+}
+
+/* Kļūdas ziņojums sarkanā krāsā */
+.kluda {
+  color: #c62828;
+}
+
+.info {
+  color: #666;
+}
+
+.statusa-rindas {
+  padding-left: 1.2rem;
+}
